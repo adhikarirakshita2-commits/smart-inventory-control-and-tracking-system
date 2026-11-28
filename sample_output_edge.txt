@@ -1,0 +1,182 @@
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): Please enter a whole number between 1 and 9.
+Enter your choice (1-9): Please enter a whole number between 1 and 9.
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Please enter a whole number that is 0 or more.
+Enter Quantity: Enter Price: Please enter a price that is 0 or more (e.g. 199.50).
+Enter Price: Product "TestItem" (ID 501) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Sort Products ---
+Need at least 2 products to sort (currently 1).
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Inventory (1 product) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+501      TestItem             Testing         5          99.50     
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Delete Product ---
+Enter Product ID to delete: Product "TestItem" (ID 501) deleted successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Inventory (0 products) ---
+The inventory is empty.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Search Product ---
+The inventory is empty.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Update Product ---
+The inventory is empty.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Delete Product ---
+The inventory is empty.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Low Stock Alert ---
+The inventory is empty.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Total Inventory Value ---
+The inventory is empty. Total value = 0.00
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+Exiting. Freeing all inventory records...
+Goodbye!

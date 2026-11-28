@@ -1,0 +1,413 @@
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Enter Price: Product "Keyboard" (ID 101) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Enter Price: Product "Mouse" (ID 102) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Enter Price: Product "Monitor" (ID 103) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Enter Price: Product "Notebook" (ID 104) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: Enter Product Name: Enter Category: Enter Quantity: Enter Price: Product "Pen" (ID 105) added successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Add Product ---
+Enter Product ID: A product with ID 101 already exists. Use Update instead.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Inventory (5 products) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+101      Keyboard             Electronics     15         700.00    
+102      Mouse                Electronics     5          400.00    
+103      Monitor              Electronics     2          8000.00   
+104      Notebook             Stationery      50         40.00     
+105      Pen                  Stationery      100        10.00     
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Search Product ---
+Enter Product ID to search: Product found:
+  ID       : 103
+  Name     : Monitor
+  Category : Electronics
+  Quantity : 2
+  Price    : 8000.00
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Search Product ---
+Enter Product ID to search: No product found with ID 999.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Update Product ---
+Enter Product ID to update: Current details -> Quantity: 5, Price: 400.00
+What do you want to update?
+  1. Quantity
+  2. Price
+  3. Both
+Enter choice (1-3): Enter new Quantity: Enter new Price: Product ID 102 updated successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Update Product ---
+Enter Product ID to update: No product found with ID 999.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Delete Product ---
+Enter Product ID to delete: Product "Keyboard" (ID 101) deleted successfully.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Delete Product ---
+Enter Product ID to delete: No product found with ID 999.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Inventory (4 products) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+102      Mouse                Electronics     20         450.00    
+103      Monitor              Electronics     2          8000.00   
+104      Notebook             Stationery      50         40.00     
+105      Pen                  Stationery      100        10.00     
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Sort Products ---
+Sort by:
+  1. Product ID
+  2. Quantity
+  3. Price
+Enter choice (1-3): Order:
+  1. Ascending
+  2. Descending
+Enter choice (1-2): Products sorted by Price (ascending).
+
+--- Inventory (4 products) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+105      Pen                  Stationery      100        10.00     
+104      Notebook             Stationery      50         40.00     
+102      Mouse                Electronics     20         450.00    
+103      Monitor              Electronics     2          8000.00   
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Sort Products ---
+Sort by:
+  1. Product ID
+  2. Quantity
+  3. Price
+Enter choice (1-3): Order:
+  1. Ascending
+  2. Descending
+Enter choice (1-2): Products sorted by Quantity (descending).
+
+--- Inventory (4 products) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+105      Pen                  Stationery      100        10.00     
+104      Notebook             Stationery      50         40.00     
+102      Mouse                Electronics     20         450.00    
+103      Monitor              Electronics     2          8000.00   
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Sort Products ---
+Sort by:
+  1. Product ID
+  2. Quantity
+  3. Price
+Enter choice (1-3): Order:
+  1. Ascending
+  2. Descending
+Enter choice (1-2): Products sorted by Product ID (ascending).
+
+--- Inventory (4 products) ---
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+102      Mouse                Electronics     20         450.00    
+103      Monitor              Electronics     2          8000.00   
+104      Notebook             Stationery      50         40.00     
+105      Pen                  Stationery      100        10.00     
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Low Stock Alert ---
+Enter the low-stock limit: Products with quantity below 10:
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+103      Monitor              Electronics     2          8000.00   
+1 product is low on stock.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Low Stock Alert ---
+Enter the low-stock limit: Products with quantity below 200:
+ID       Name                 Category        Quantity   Price     
+----------------------------------------------------------------
+102      Mouse                Electronics     20         450.00    
+103      Monitor              Electronics     2          8000.00   
+104      Notebook             Stationery      50         40.00     
+105      Pen                  Stationery      100        10.00     
+4 products are low on stock.
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+--- Total Inventory Value ---
+Total value of all stock (sum of quantity x price) = 28000.00
+
+========================================
+ SMART INVENTORY CONTROL AND TRACKING SYSTEM
+========================================
+1. Add Product
+2. Display Products
+3. Search Product
+4. Update Product
+5. Delete Product
+6. Sort Products
+7. Low Stock Alert
+8. Total Inventory Value
+9. Exit
+Enter your choice (1-9): 
+Exiting. Freeing all inventory records...
+Goodbye!
